@@ -1,2 +1,3 @@
-# event-invitations-barcode
-Event invitations website with barcode-based entry
+# Event Invitations Website
+
+A website for event invitations with barcode-based entry.
